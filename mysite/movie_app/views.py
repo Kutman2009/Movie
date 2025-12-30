@@ -6,7 +6,7 @@ from .pagination import MoviePagination, CategoryPagination, GenrePagination
 from .permissions import UserStatusPermissions, CreatePermissions
 from rest_framework.response import Response
 from rest_framework_simplejwt.views import TokenObtainPairView
-from rest_framework_simplejwt.views import RefreshToken
+from rest_framework_simplejwt.tokens import RefreshToken
 
 from .models import (
     UserProfile, Category, Genre, Country, Director, Actor,
